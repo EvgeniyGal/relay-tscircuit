@@ -1,0 +1,29 @@
+{
+  "name": "relay-tscircuit",
+  "version": "1.0.0",
+  "description": "Dual 220V relay driver board (2× SRD Form C, NPN drivers)",
+  "main": "index.circuit.tsx",
+  "keywords": [
+    "tscircuit",
+    "circuit",
+    "pcb",
+    "electronics",
+    "relay"
+  ],
+  "scripts": {
+    "tsci": "bun ./node_modules/tscircuit/cli.mjs",
+    "dev": "bun ./node_modules/tscircuit/cli.mjs dev",
+    "build": "bun ./node_modules/tscircuit/cli.mjs build",
+    "export:kicad": "bun ./node_modules/tscircuit/cli.mjs export index.circuit.tsx -f kicad_zip -o dist/relay-dual-kicad.zip",
+    "snapshot": "bun ./node_modules/tscircuit/cli.mjs snapshot",
+    "snapshot:update": "bun ./node_modules/tscircuit/cli.mjs snapshot --update",
+    "start": "bun ./node_modules/tscircuit/cli.mjs dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "bun": "^1.4.5",
+    "tscircuit": "^0.0.3366",
+    "typescript": "^5.0.0"
+  }
+}
